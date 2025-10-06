@@ -1,0 +1,18 @@
+.nav {
+    background-color: #131921;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    .search {
+        display: flex;
+        gap: 0px;
+        i {
+            color: black;
+        }
+    }
+    .fa-shopping-cart {
+            color: white;
+            font-size: 1.5em;
+        }
+}

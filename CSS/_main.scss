@@ -1,0 +1,18 @@
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    .item {
+        border: 1px solid grey;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+        h3 {
+            text-align: center;
+        }
+        img {
+            width: 8em;
+        }
+    }
+}
